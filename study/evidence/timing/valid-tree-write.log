@@ -1,0 +1,505 @@
+/----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)
+
+-- Executing script file `valid-tree-write.ys' --
+
+1. Executing JSON frontend.
+Importing module study_top from JSON tree.
+Importing module sky130_fd_sc_hd__xor3_4 from JSON tree.
+Importing module sky130_fd_sc_hd__xor3_2 from JSON tree.
+Importing module sky130_fd_sc_hd__xor3_1 from JSON tree.
+Importing module sky130_fd_sc_hd__xor2_4 from JSON tree.
+Importing module sky130_fd_sc_hd__xor2_2 from JSON tree.
+Importing module sky130_fd_sc_hd__xor2_1 from JSON tree.
+Importing module sky130_fd_sc_hd__xnor3_4 from JSON tree.
+Importing module sky130_fd_sc_hd__xnor3_2 from JSON tree.
+Importing module sky130_fd_sc_hd__xnor3_1 from JSON tree.
+Importing module sky130_fd_sc_hd__xnor2_4 from JSON tree.
+Importing module sky130_fd_sc_hd__xnor2_2 from JSON tree.
+Importing module sky130_fd_sc_hd__xnor2_1 from JSON tree.
+Importing module sky130_fd_sc_hd__sedfxtp_4 from JSON tree.
+Importing module sky130_fd_sc_hd__sedfxtp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__sedfxtp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__sedfxbp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__sedfxbp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__sdlclkp_4 from JSON tree.
+Importing module sky130_fd_sc_hd__sdlclkp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__sdlclkp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfxtp_4 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfxtp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfxtp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfxbp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfxbp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfstp_4 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfstp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfstp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfsbp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfsbp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfrtp_4 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfrtp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfrtp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfrtn_1 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfrbp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfrbp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfbbp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfbbn_2 from JSON tree.
+Importing module sky130_fd_sc_hd__sdfbbn_1 from JSON tree.
+Importing module sky130_fd_sc_hd__probec_p_8 from JSON tree.
+Importing module sky130_fd_sc_hd__probe_p_8 from JSON tree.
+Importing module sky130_fd_sc_hd__or4bb_4 from JSON tree.
+Importing module sky130_fd_sc_hd__or4bb_2 from JSON tree.
+Importing module sky130_fd_sc_hd__or4bb_1 from JSON tree.
+Importing module sky130_fd_sc_hd__or4b_4 from JSON tree.
+Importing module sky130_fd_sc_hd__or4b_2 from JSON tree.
+Importing module sky130_fd_sc_hd__or4b_1 from JSON tree.
+Importing module sky130_fd_sc_hd__or4_4 from JSON tree.
+Importing module sky130_fd_sc_hd__or4_2 from JSON tree.
+Importing module sky130_fd_sc_hd__or4_1 from JSON tree.
+Importing module sky130_fd_sc_hd__or3b_4 from JSON tree.
+Importing module sky130_fd_sc_hd__or3b_2 from JSON tree.
+Importing module sky130_fd_sc_hd__or3b_1 from JSON tree.
+Importing module sky130_fd_sc_hd__or3_4 from JSON tree.
+Importing module sky130_fd_sc_hd__or3_2 from JSON tree.
+Importing module sky130_fd_sc_hd__or3_1 from JSON tree.
+Importing module sky130_fd_sc_hd__or2b_4 from JSON tree.
+Importing module sky130_fd_sc_hd__or2b_2 from JSON tree.
+Importing module sky130_fd_sc_hd__or2b_1 from JSON tree.
+Importing module sky130_fd_sc_hd__or2_4 from JSON tree.
+Importing module sky130_fd_sc_hd__or2_2 from JSON tree.
+Importing module sky130_fd_sc_hd__or2_1 from JSON tree.
+Importing module sky130_fd_sc_hd__or2_0 from JSON tree.
+Importing module sky130_fd_sc_hd__o41ai_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o41ai_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o41ai_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o41a_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o41a_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o41a_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o32ai_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o32ai_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o32ai_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o32a_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o32a_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o32a_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o31ai_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o31ai_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o31ai_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o31a_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o31a_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o31a_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o311ai_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o311ai_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o311ai_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o311ai_0 from JSON tree.
+Importing module sky130_fd_sc_hd__o311a_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o311a_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o311a_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o2bb2ai_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o2bb2ai_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o2bb2ai_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o2bb2a_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o2bb2a_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o2bb2a_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o22ai_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o22ai_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o22ai_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o22a_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o22a_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o22a_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o221ai_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o221ai_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o221ai_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o221a_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o221a_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o221a_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o21bai_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o21bai_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o21bai_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o21ba_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o21ba_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o21ba_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o21ai_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o21ai_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o21ai_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o21ai_0 from JSON tree.
+Importing module sky130_fd_sc_hd__o21a_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o21a_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o21a_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o211ai_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o211ai_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o211ai_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o211a_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o211a_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o211a_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o2111ai_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o2111ai_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o2111ai_1 from JSON tree.
+Importing module sky130_fd_sc_hd__o2111a_4 from JSON tree.
+Importing module sky130_fd_sc_hd__o2111a_2 from JSON tree.
+Importing module sky130_fd_sc_hd__o2111a_1 from JSON tree.
+Importing module sky130_fd_sc_hd__nor4bb_4 from JSON tree.
+Importing module sky130_fd_sc_hd__nor4bb_2 from JSON tree.
+Importing module sky130_fd_sc_hd__nor4bb_1 from JSON tree.
+Importing module sky130_fd_sc_hd__nor4b_4 from JSON tree.
+Importing module sky130_fd_sc_hd__nor4b_2 from JSON tree.
+Importing module sky130_fd_sc_hd__nor4b_1 from JSON tree.
+Importing module sky130_fd_sc_hd__nor4_4 from JSON tree.
+Importing module sky130_fd_sc_hd__nor4_2 from JSON tree.
+Importing module sky130_fd_sc_hd__nor4_1 from JSON tree.
+Importing module sky130_fd_sc_hd__nor3b_4 from JSON tree.
+Importing module sky130_fd_sc_hd__nor3b_2 from JSON tree.
+Importing module sky130_fd_sc_hd__nor3b_1 from JSON tree.
+Importing module sky130_fd_sc_hd__nor3_4 from JSON tree.
+Importing module sky130_fd_sc_hd__nor3_2 from JSON tree.
+Importing module sky130_fd_sc_hd__nor3_1 from JSON tree.
+Importing module sky130_fd_sc_hd__nor2b_4 from JSON tree.
+Importing module sky130_fd_sc_hd__nor2b_2 from JSON tree.
+Importing module sky130_fd_sc_hd__nor2b_1 from JSON tree.
+Importing module sky130_fd_sc_hd__nor2_8 from JSON tree.
+Importing module sky130_fd_sc_hd__nor2_4 from JSON tree.
+Importing module sky130_fd_sc_hd__nor2_2 from JSON tree.
+Importing module sky130_fd_sc_hd__nor2_1 from JSON tree.
+Importing module sky130_fd_sc_hd__nand4bb_4 from JSON tree.
+Importing module sky130_fd_sc_hd__nand4bb_2 from JSON tree.
+Importing module sky130_fd_sc_hd__nand4bb_1 from JSON tree.
+Importing module sky130_fd_sc_hd__nand4b_4 from JSON tree.
+Importing module sky130_fd_sc_hd__nand4b_2 from JSON tree.
+Importing module sky130_fd_sc_hd__nand4b_1 from JSON tree.
+Importing module sky130_fd_sc_hd__nand4_4 from JSON tree.
+Importing module sky130_fd_sc_hd__nand4_2 from JSON tree.
+Importing module sky130_fd_sc_hd__nand4_1 from JSON tree.
+Importing module sky130_fd_sc_hd__nand3b_4 from JSON tree.
+Importing module sky130_fd_sc_hd__nand3b_2 from JSON tree.
+Importing module sky130_fd_sc_hd__nand3b_1 from JSON tree.
+Importing module sky130_fd_sc_hd__nand3_4 from JSON tree.
+Importing module sky130_fd_sc_hd__nand3_2 from JSON tree.
+Importing module sky130_fd_sc_hd__nand3_1 from JSON tree.
+Importing module sky130_fd_sc_hd__nand2b_4 from JSON tree.
+Importing module sky130_fd_sc_hd__nand2b_2 from JSON tree.
+Importing module sky130_fd_sc_hd__nand2b_1 from JSON tree.
+Importing module sky130_fd_sc_hd__nand2_8 from JSON tree.
+Importing module sky130_fd_sc_hd__nand2_4 from JSON tree.
+Importing module sky130_fd_sc_hd__nand2_2 from JSON tree.
+Importing module sky130_fd_sc_hd__nand2_1 from JSON tree.
+Importing module sky130_fd_sc_hd__mux4_4 from JSON tree.
+Importing module sky130_fd_sc_hd__mux4_2 from JSON tree.
+Importing module sky130_fd_sc_hd__mux4_1 from JSON tree.
+Importing module sky130_fd_sc_hd__mux2i_4 from JSON tree.
+Importing module sky130_fd_sc_hd__mux2i_2 from JSON tree.
+Importing module sky130_fd_sc_hd__mux2i_1 from JSON tree.
+Importing module sky130_fd_sc_hd__mux2_8 from JSON tree.
+Importing module sky130_fd_sc_hd__mux2_4 from JSON tree.
+Importing module sky130_fd_sc_hd__mux2_2 from JSON tree.
+Importing module sky130_fd_sc_hd__mux2_1 from JSON tree.
+Importing module sky130_fd_sc_hd__maj3_4 from JSON tree.
+Importing module sky130_fd_sc_hd__maj3_2 from JSON tree.
+Importing module sky130_fd_sc_hd__maj3_1 from JSON tree.
+Importing module sky130_fd_sc_hd__macro_sparecell from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_isobufsrckapwr_16 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_isobufsrc_8 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_isobufsrc_4 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_isobufsrc_2 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_isobufsrc_16 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_isobufsrc_1 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_inputisolatch_1 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_inputiso1p_1 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_inputiso1n_1 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_inputiso0p_1 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_inputiso0n_1 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_decapkapwr_8 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_decapkapwr_6 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_decapkapwr_4 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_decapkapwr_3 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_decapkapwr_12 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_clkinvkapwr_8 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_clkinvkapwr_4 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_clkinvkapwr_2 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_clkinvkapwr_16 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_clkinvkapwr_1 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_clkbufkapwr_8 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_clkbufkapwr_4 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_clkbufkapwr_2 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_clkbufkapwr_16 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_clkbufkapwr_1 from JSON tree.
+Importing module sky130_fd_sc_hd__lpflow_bleeder_1 from JSON tree.
+Importing module sky130_fd_sc_hd__inv_8 from JSON tree.
+Importing module sky130_fd_sc_hd__inv_6 from JSON tree.
+Importing module sky130_fd_sc_hd__inv_4 from JSON tree.
+Importing module sky130_fd_sc_hd__inv_2 from JSON tree.
+Importing module sky130_fd_sc_hd__inv_16 from JSON tree.
+Importing module sky130_fd_sc_hd__inv_12 from JSON tree.
+Importing module sky130_fd_sc_hd__inv_1 from JSON tree.
+Importing module sky130_fd_sc_hd__ha_4 from JSON tree.
+Importing module sky130_fd_sc_hd__ha_2 from JSON tree.
+Importing module sky130_fd_sc_hd__ha_1 from JSON tree.
+Importing module sky130_fd_sc_hd__fahcon_1 from JSON tree.
+Importing module sky130_fd_sc_hd__fahcin_1 from JSON tree.
+Importing module sky130_fd_sc_hd__fah_1 from JSON tree.
+Importing module sky130_fd_sc_hd__fa_4 from JSON tree.
+Importing module sky130_fd_sc_hd__fa_2 from JSON tree.
+Importing module sky130_fd_sc_hd__fa_1 from JSON tree.
+Importing module sky130_fd_sc_hd__einvp_8 from JSON tree.
+Importing module sky130_fd_sc_hd__einvp_4 from JSON tree.
+Importing module sky130_fd_sc_hd__einvp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__einvp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__einvn_8 from JSON tree.
+Importing module sky130_fd_sc_hd__einvn_4 from JSON tree.
+Importing module sky130_fd_sc_hd__einvn_2 from JSON tree.
+Importing module sky130_fd_sc_hd__einvn_1 from JSON tree.
+Importing module sky130_fd_sc_hd__einvn_0 from JSON tree.
+Importing module sky130_fd_sc_hd__edfxtp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__edfxbp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__ebufn_8 from JSON tree.
+Importing module sky130_fd_sc_hd__ebufn_4 from JSON tree.
+Importing module sky130_fd_sc_hd__ebufn_2 from JSON tree.
+Importing module sky130_fd_sc_hd__ebufn_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dlymetal6s6s_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dlymetal6s4s_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dlymetal6s2s_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dlygate4sd3_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dlygate4sd2_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dlygate4sd1_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dlxtp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dlxtn_4 from JSON tree.
+Importing module sky130_fd_sc_hd__dlxtn_2 from JSON tree.
+Importing module sky130_fd_sc_hd__dlxtn_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dlxbp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dlxbn_2 from JSON tree.
+Importing module sky130_fd_sc_hd__dlxbn_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dlrtp_4 from JSON tree.
+Importing module sky130_fd_sc_hd__dlrtp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__dlrtp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dlrtn_4 from JSON tree.
+Importing module sky130_fd_sc_hd__dlrtn_2 from JSON tree.
+Importing module sky130_fd_sc_hd__dlrtn_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dlrbp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__dlrbp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dlrbn_2 from JSON tree.
+Importing module sky130_fd_sc_hd__dlrbn_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dlclkp_4 from JSON tree.
+Importing module sky130_fd_sc_hd__dlclkp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__dlclkp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__diode_2 from JSON tree.
+Importing module sky130_fd_sc_hd__dfxtp_4 from JSON tree.
+Importing module sky130_fd_sc_hd__dfxtp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__dfxtp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dfxbp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__dfxbp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dfstp_4 from JSON tree.
+Importing module sky130_fd_sc_hd__dfstp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__dfstp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dfsbp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__dfsbp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dfrtp_4 from JSON tree.
+Importing module sky130_fd_sc_hd__dfrtp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__dfrtp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dfrtn_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dfrbp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__dfrbp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dfbbp_1 from JSON tree.
+Importing module sky130_fd_sc_hd__dfbbn_2 from JSON tree.
+Importing module sky130_fd_sc_hd__dfbbn_1 from JSON tree.
+Importing module sky130_fd_sc_hd__decap_8 from JSON tree.
+Importing module sky130_fd_sc_hd__decap_6 from JSON tree.
+Importing module sky130_fd_sc_hd__decap_4 from JSON tree.
+Importing module sky130_fd_sc_hd__decap_3 from JSON tree.
+Importing module sky130_fd_sc_hd__decap_12 from JSON tree.
+Importing module sky130_fd_sc_hd__conb_1 from JSON tree.
+Importing module sky130_fd_sc_hd__clkinvlp_4 from JSON tree.
+Importing module sky130_fd_sc_hd__clkinvlp_2 from JSON tree.
+Importing module sky130_fd_sc_hd__clkinv_8 from JSON tree.
+Importing module sky130_fd_sc_hd__clkinv_4 from JSON tree.
+Importing module sky130_fd_sc_hd__clkinv_2 from JSON tree.
+Importing module sky130_fd_sc_hd__clkinv_16 from JSON tree.
+Importing module sky130_fd_sc_hd__clkinv_1 from JSON tree.
+Importing module sky130_fd_sc_hd__clkdlybuf4s50_2 from JSON tree.
+Importing module sky130_fd_sc_hd__clkdlybuf4s50_1 from JSON tree.
+Importing module sky130_fd_sc_hd__clkdlybuf4s25_2 from JSON tree.
+Importing module sky130_fd_sc_hd__clkdlybuf4s25_1 from JSON tree.
+Importing module sky130_fd_sc_hd__clkdlybuf4s18_2 from JSON tree.
+Importing module sky130_fd_sc_hd__clkdlybuf4s18_1 from JSON tree.
+Importing module sky130_fd_sc_hd__clkdlybuf4s15_2 from JSON tree.
+Importing module sky130_fd_sc_hd__clkdlybuf4s15_1 from JSON tree.
+Importing module sky130_fd_sc_hd__clkbuf_8 from JSON tree.
+Importing module sky130_fd_sc_hd__clkbuf_4 from JSON tree.
+Importing module sky130_fd_sc_hd__clkbuf_2 from JSON tree.
+Importing module sky130_fd_sc_hd__clkbuf_16 from JSON tree.
+Importing module sky130_fd_sc_hd__clkbuf_1 from JSON tree.
+Importing module sky130_fd_sc_hd__bufinv_8 from JSON tree.
+Importing module sky130_fd_sc_hd__bufinv_16 from JSON tree.
+Importing module sky130_fd_sc_hd__bufbuf_8 from JSON tree.
+Importing module sky130_fd_sc_hd__bufbuf_16 from JSON tree.
+Importing module sky130_fd_sc_hd__buf_8 from JSON tree.
+Importing module sky130_fd_sc_hd__buf_6 from JSON tree.
+Importing module sky130_fd_sc_hd__buf_4 from JSON tree.
+Importing module sky130_fd_sc_hd__buf_2 from JSON tree.
+Importing module sky130_fd_sc_hd__buf_16 from JSON tree.
+Importing module sky130_fd_sc_hd__buf_12 from JSON tree.
+Importing module sky130_fd_sc_hd__buf_1 from JSON tree.
+Importing module sky130_fd_sc_hd__and4bb_4 from JSON tree.
+Importing module sky130_fd_sc_hd__and4bb_2 from JSON tree.
+Importing module sky130_fd_sc_hd__and4bb_1 from JSON tree.
+Importing module sky130_fd_sc_hd__and4b_4 from JSON tree.
+Importing module sky130_fd_sc_hd__and4b_2 from JSON tree.
+Importing module sky130_fd_sc_hd__and4b_1 from JSON tree.
+Importing module sky130_fd_sc_hd__and4_4 from JSON tree.
+Importing module sky130_fd_sc_hd__and4_2 from JSON tree.
+Importing module sky130_fd_sc_hd__and4_1 from JSON tree.
+Importing module sky130_fd_sc_hd__and3b_4 from JSON tree.
+Importing module sky130_fd_sc_hd__and3b_2 from JSON tree.
+Importing module sky130_fd_sc_hd__and3b_1 from JSON tree.
+Importing module sky130_fd_sc_hd__and3_4 from JSON tree.
+Importing module sky130_fd_sc_hd__and3_2 from JSON tree.
+Importing module sky130_fd_sc_hd__and3_1 from JSON tree.
+Importing module sky130_fd_sc_hd__and2b_4 from JSON tree.
+Importing module sky130_fd_sc_hd__and2b_2 from JSON tree.
+Importing module sky130_fd_sc_hd__and2b_1 from JSON tree.
+Importing module sky130_fd_sc_hd__and2_4 from JSON tree.
+Importing module sky130_fd_sc_hd__and2_2 from JSON tree.
+Importing module sky130_fd_sc_hd__and2_1 from JSON tree.
+Importing module sky130_fd_sc_hd__and2_0 from JSON tree.
+Importing module sky130_fd_sc_hd__a41oi_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a41oi_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a41oi_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a41o_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a41o_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a41o_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a32oi_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a32oi_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a32oi_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a32o_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a32o_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a32o_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a31oi_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a31oi_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a31oi_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a31o_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a31o_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a31o_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a311oi_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a311oi_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a311oi_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a311o_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a311o_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a311o_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a2bb2oi_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a2bb2oi_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a2bb2oi_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a2bb2o_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a2bb2o_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a2bb2o_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a22oi_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a22oi_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a22oi_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a22o_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a22o_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a22o_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a222oi_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a221oi_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a221oi_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a221oi_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a221o_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a221o_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a221o_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a21oi_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a21oi_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a21oi_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a21o_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a21o_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a21o_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a21boi_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a21boi_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a21boi_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a21boi_0 from JSON tree.
+Importing module sky130_fd_sc_hd__a21bo_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a21bo_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a21bo_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a211oi_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a211oi_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a211oi_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a211o_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a211o_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a211o_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a2111oi_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a2111oi_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a2111oi_1 from JSON tree.
+Importing module sky130_fd_sc_hd__a2111oi_0 from JSON tree.
+Importing module sky130_fd_sc_hd__a2111o_4 from JSON tree.
+Importing module sky130_fd_sc_hd__a2111o_2 from JSON tree.
+Importing module sky130_fd_sc_hd__a2111o_1 from JSON tree.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \study_top
+
+2.2. Analyzing design hierarchy..
+Top module:  \study_top
+Removed 0 unused modules.
+
+3. Executing CHECK pass (checking for obvious problems).
+Checking module study_top...
+Found and reported 0 problems.
+
+4. Printing statistics.
+
+=== study_top ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        |
+     2842        - wires
+     5032        - wire bits
+     1427        - public wires
+     3617        - public wire bits
+       10        - ports
+       79        - port bits
+     4900  8.1E+04 cells
+        1    8.758   sky130_fd_sc_hd__a211o_1
+       64  480.461   sky130_fd_sc_hd__a21o_1
+       32  160.154   sky130_fd_sc_hd__a21oi_1
+       51  446.678   sky130_fd_sc_hd__a221oi_1
+      474  4744.55   sky130_fd_sc_hd__a222oi_1
+       51  446.678   sky130_fd_sc_hd__a22o_1
+      216 1.62E+03   sky130_fd_sc_hd__a22oi_1
+      261 1.63E+03   sky130_fd_sc_hd__a31oi_1
+        3   26.275   sky130_fd_sc_hd__a41oi_1
+        1    6.256   sky130_fd_sc_hd__and2_0
+       66  412.896   sky130_fd_sc_hd__and3_1
+        5   43.792   sky130_fd_sc_hd__and3b_1
+     1415 7.08E+03   sky130_fd_sc_hd__buf_2
+        1    3.754   sky130_fd_sc_hd__clkinv_1
+       64  1.6E+03   sky130_fd_sc_hd__dfrtp_1
+     2048 6.15E+04   sky130_fd_sc_hd__edfxtp_1
+        1    6.256   sky130_fd_sc_hd__lpflow_inputiso1p_1
+        1    6.256   sky130_fd_sc_hd__lpflow_isobufsrc_1
+       56  210.202   sky130_fd_sc_hd__nand2_1
+        2    10.01   sky130_fd_sc_hd__nand3_1
+        2   15.014   sky130_fd_sc_hd__nand3b_1
+        2    7.507   sky130_fd_sc_hd__nor2_1
+        7   43.792   sky130_fd_sc_hd__nor2b_1
+        2    10.01   sky130_fd_sc_hd__nor3_1
+        5   37.536   sky130_fd_sc_hd__nor3b_1
+       66  412.896   sky130_fd_sc_hd__nor4_1
+        1    6.256   sky130_fd_sc_hd__or3_1
+        2   17.517   sky130_fd_sc_hd__or3b_1
+
+   Chip area for module '\study_top': 81000.185600
+     of which used for sequential elements: 63100.518400 (77.90%)
+
+5. Executing Verilog backend.
+Dumping module `\study_top'.
+
+End of script. Logfile hash: 30caeecce9, CPU: user 0.54s system 0.04s, MEM: 70.31 MB peak
+Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)
+Time spent: 58% 2x write_verilog (0 sec), 22% 2x read_json (0 sec), ...

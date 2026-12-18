@@ -1,5 +1,7 @@
 # How much does clearing the APB RAM cost?
 
+**[Timing follow-up](TIMING.md)** · Both unbuffered designs below missed a 10 ns study target. After limiting fanout, both met the modeled constraints at three corners. The buffered valid-bit design used 11.28% less cell area than the buffered full-reset design.
+
 The [released RAM](../rtl/design.sv) clears 2,048 data bits on asynchronous reset. The [experimental RAM](valid_ram.sv) clears 64 valid bits and masks invalid reads to zero. On the same SKY130 HD mapping, estimated cell area fell **12.25%**. This trades physical erasure for a smaller implementation. Keep the released design when reset must clear the payload itself.
 
 | Measured at the same top-level pins | Released | Valid bits |

@@ -1,0 +1,1033 @@
+{
+  "status": "MEASURED",
+  "hashes": {
+    "pulse_test.sv": "3b972955361e87e445444558f878f9cd822908b793379bab9f61e7220737f2ee",
+    "timing.tcl": "1acb39bcdc024bdd2d92afc53dbe2b06c88a0d841416c69543779f6b9780523e",
+    "timing.py": "00fc56c6569468b196b35fb3385ec36377b0a2f8f9b14f3abf24083328fa8ee7",
+    "fanout.py": "2dc681625c217174508bf19e9af60589a7fa0b3fa277112eb631a40cad0104fd",
+    "results.json": "7999ee84c290c2d6c045ca4410d1949e14fc173028d0a59a294f0b6059d39536",
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+    "sky130_fd_sc_hd__ss_100C_1v60.lib": "9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361",
+    "sky130_fd_sc_hd__ff_n40C_1v95.lib": "fb61d91c55a7f85b1989e8149d040b13ba5e7f5478f5bf0c3c16c5da30720139"
+  },
+  "tools": {
+    "sta": "2.7.0",
+    "yosys": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+    "iverilog": "Icarus Verilog version 13.0 (devel) ()"
+  },
+  "commands": [
+    {
+      "label": "sta",
+      "args": [
+        "sta",
+        "-version"
+      ],
+      "exit": 0,
+      "env": {}
+    },
+    {
+      "label": "yosys",
+      "args": [
+        "yosys",
+        "-V"
+      ],
+      "exit": 0,
+      "env": {}
+    },
+    {
+      "label": "iverilog",
+      "args": [
+        "iverilog",
+        "-V"
+      ],
+      "exit": 0,
+      "env": {}
+    },
+    {
+      "label": "original-tt_025C_1v80",
+      "args": [
+        "sta",
+        "-no_init",
+        "-no_splash",
+        "-exit",
+        "timing.tcl"
+      ],
+      "exit": 0,
+      "env": {
+        "APB_NET": "original.v",
+        "APB_LIB": "sky130_fd_sc_hd__tt_025C_1v80.lib"
+      }
+    },
+    {
+      "label": "original-ss_100C_1v60",
+      "args": [
+        "sta",
+        "-no_init",
+        "-no_splash",
+        "-exit",
+        "timing.tcl"
+      ],
+      "exit": 0,
+      "env": {
+        "APB_NET": "original.v",
+        "APB_LIB": "sky130_fd_sc_hd__ss_100C_1v60.lib"
+      }
+    },
+    {
+      "label": "original-ff_n40C_1v95",
+      "args": [
+        "sta",
+        "-no_init",
+        "-no_splash",
+        "-exit",
+        "timing.tcl"
+      ],
+      "exit": 0,
+      "env": {
+        "APB_NET": "original.v",
+        "APB_LIB": "sky130_fd_sc_hd__ff_n40C_1v95.lib"
+      }
+    },
+    {
+      "label": "original-read",
+      "args": [
+        "yosys",
+        "-s",
+        "original-read.ys"
+      ],
+      "exit": 0,
+      "env": {}
+    },
+    {
+      "label": "original-tree-write",
+      "args": [
+        "yosys",
+        "-s",
+        "original-tree-write.ys"
+      ],
+      "exit": 0,
+      "env": {}
+    },
+    {
+      "label": "original-tree-model",
+      "args": [
+        "yosys",
+        "-s",
+        "original-tree-model.ys"
+      ],
+      "exit": 0,
+      "env": {}
+    },
+    {
+      "label": "original-tree-compile",
+      "args": [
+        "iverilog",
+        "-g2012",
+        "-s",
+        "pulse_test",
+        "-o",
+        "original-tree",
+        "original-tree-sim.v",
+        "pulse_test.sv"
+      ],
+      "exit": 0,
+      "env": {}
+    },
+    {
+      "label": "original-tree-pulse",
+      "args": [
+        "vvp",
+        "original-tree"
+      ],
+      "exit": 0,
+      "env": {}
+    },
+    {
+      "label": "original-tree-tt_025C_1v80",
+      "args": [
+        "sta",
+        "-no_init",
+        "-no_splash",
+        "-exit",
+        "timing.tcl"
+      ],
+      "exit": 0,
+      "env": {
+        "APB_NET": "original-tree.v",
+        "APB_LIB": "sky130_fd_sc_hd__tt_025C_1v80.lib"
+      }
+    },
+    {
+      "label": "original-tree-ss_100C_1v60",
+      "args": [
+        "sta",
+        "-no_init",
+        "-no_splash",
+        "-exit",
+        "timing.tcl"
+      ],
+      "exit": 0,
+      "env": {
+        "APB_NET": "original-tree.v",
+        "APB_LIB": "sky130_fd_sc_hd__ss_100C_1v60.lib"
+      }
+    },
+    {
+      "label": "original-tree-ff_n40C_1v95",
+      "args": [
+        "sta",
+        "-no_init",
+        "-no_splash",
+        "-exit",
+        "timing.tcl"
+      ],
+      "exit": 0,
+      "env": {
+        "APB_NET": "original-tree.v",
+        "APB_LIB": "sky130_fd_sc_hd__ff_n40C_1v95.lib"
+      }
+    },
+    {
+      "label": "valid-tt_025C_1v80",
+      "args": [
+        "sta",
+        "-no_init",
+        "-no_splash",
+        "-exit",
+        "timing.tcl"
+      ],
+      "exit": 0,
+      "env": {
+        "APB_NET": "valid.v",
+        "APB_LIB": "sky130_fd_sc_hd__tt_025C_1v80.lib"
+      }
+    },
+    {
+      "label": "valid-ss_100C_1v60",
+      "args": [
+        "sta",
+        "-no_init",
+        "-no_splash",
+        "-exit",
+        "timing.tcl"
+      ],
+      "exit": 0,
+      "env": {
+        "APB_NET": "valid.v",
+        "APB_LIB": "sky130_fd_sc_hd__ss_100C_1v60.lib"
+      }
+    },
+    {
+      "label": "valid-ff_n40C_1v95",
+      "args": [
+        "sta",
+        "-no_init",
+        "-no_splash",
+        "-exit",
+        "timing.tcl"
+      ],
+      "exit": 0,
+      "env": {
+        "APB_NET": "valid.v",
+        "APB_LIB": "sky130_fd_sc_hd__ff_n40C_1v95.lib"
+      }
+    },
+    {
+      "label": "valid-read",
+      "args": [
+        "yosys",
+        "-s",
+        "valid-read.ys"
+      ],
+      "exit": 0,
+      "env": {}
+    },
+    {
+      "label": "valid-tree-write",
+      "args": [
+        "yosys",
+        "-s",
+        "valid-tree-write.ys"
+      ],
+      "exit": 0,
+      "env": {}
+    },
+    {
+      "label": "valid-tree-model",
+      "args": [
+        "yosys",
+        "-s",
+        "valid-tree-model.ys"
+      ],
+      "exit": 0,
+      "env": {}
+    },
+    {
+      "label": "valid-tree-compile",
+      "args": [
+        "iverilog",
+        "-g2012",
+        "-s",
+        "pulse_test",
+        "-o",
+        "valid-tree",
+        "valid-tree-sim.v",
+        "pulse_test.sv"
+      ],
+      "exit": 0,
+      "env": {}
+    },
+    {
+      "label": "valid-tree-pulse",
+      "args": [
+        "vvp",
+        "valid-tree"
+      ],
+      "exit": 0,
+      "env": {}
+    },
+    {
+      "label": "valid-tree-tt_025C_1v80",
+      "args": [
+        "sta",
+        "-no_init",
+        "-no_splash",
+        "-exit",
+        "timing.tcl"
+      ],
+      "exit": 0,
+      "env": {
+        "APB_NET": "valid-tree.v",
+        "APB_LIB": "sky130_fd_sc_hd__tt_025C_1v80.lib"
+      }
+    },
+    {
+      "label": "valid-tree-ss_100C_1v60",
+      "args": [
+        "sta",
+        "-no_init",
+        "-no_splash",
+        "-exit",
+        "timing.tcl"
+      ],
+      "exit": 0,
+      "env": {
+        "APB_NET": "valid-tree.v",
+        "APB_LIB": "sky130_fd_sc_hd__ss_100C_1v60.lib"
+      }
+    },
+    {
+      "label": "valid-tree-ff_n40C_1v95",
+      "args": [
+        "sta",
+        "-no_init",
+        "-no_splash",
+        "-exit",
+        "timing.tcl"
+      ],
+      "exit": 0,
+      "env": {
+        "APB_NET": "valid-tree.v",
+        "APB_LIB": "sky130_fd_sc_hd__ff_n40C_1v95.lib"
+      }
+    }
+  ],
+  "variants": {
+    "original": {
+      "area_um2": 84233.2864,
+      "sha256": "4fd4c1bed2efe0fa3f7495e534685a3e9026a5a1e67e6dba579cd620c40c3d37",
+      "corners": {
+        "tt_025C_1v80": {
+          "max": {
+            "worst_ns": -9.51757,
+            "paths": {
+              "pin_read": {
+                "slack_ns": -8.41462,
+                "start": "addr[3]",
+                "end": "rdata[3]"
+              },
+              "reg_read": {
+                "slack_ns": 7.03927,
+                "start": "_6979_",
+                "end": "rdata[10]"
+              },
+              "pin_store": {
+                "slack_ns": -9.51757,
+                "start": "addr[2]",
+                "end": "_7310_"
+              },
+              "feedback": {
+                "slack_ns": 9.14609,
+                "start": "_6670_",
+                "end": "_6670_"
+              }
+            }
+          },
+          "min": {
+            "worst_ns": 0.35514,
+            "paths": {
+              "pin_read": {
+                "slack_ns": 0.95111,
+                "start": "sel",
+                "end": "rdata[0]"
+              },
+              "reg_read": {
+                "slack_ns": 0.71398,
+                "start": "_7868_",
+                "end": "rdata[0]"
+              },
+              "pin_store": {
+                "slack_ns": 0.35514,
+                "start": "wdata[31]",
+                "end": "_6652_"
+              },
+              "feedback": {
+                "slack_ns": 0.43006,
+                "start": "_6652_",
+                "end": "_6652_"
+              }
+            }
+          },
+          "max_capacitance": 72,
+          "max_slew": 5563,
+          "within_limits": false
+        },
+        "ss_100C_1v60": {
+          "max": {
+            "worst_ns": -25.45231,
+            "paths": {
+              "pin_read": {
+                "slack_ns": -21.62513,
+                "start": "addr[2]",
+                "end": "rdata[10]"
+              },
+              "reg_read": {
+                "slack_ns": 5.68736,
+                "start": "_6979_",
+                "end": "rdata[10]"
+              },
+              "pin_store": {
+                "slack_ns": -25.45231,
+                "start": "addr[2]",
+                "end": "_7310_"
+              },
+              "feedback": {
+                "slack_ns": 8.24236,
+                "start": "_6670_",
+                "end": "_6670_"
+              }
+            }
+          },
+          "min": {
+            "worst_ns": 0.50002,
+            "paths": {
+              "pin_read": {
+                "slack_ns": 1.62512,
+                "start": "sel",
+                "end": "rdata[0]"
+              },
+              "reg_read": {
+                "slack_ns": 1.55844,
+                "start": "_7868_",
+                "end": "rdata[0]"
+              },
+              "pin_store": {
+                "slack_ns": 0.50002,
+                "start": "wdata[31]",
+                "end": "_6652_"
+              },
+              "feedback": {
+                "slack_ns": 0.90498,
+                "start": "_6652_",
+                "end": "_6652_"
+              }
+            }
+          },
+          "max_capacitance": 77,
+          "max_slew": 5904,
+          "within_limits": false
+        },
+        "ff_n40C_1v95": {
+          "max": {
+            "worst_ns": -2.01582,
+            "paths": {
+              "pin_read": {
+                "slack_ns": -1.64398,
+                "start": "addr[4]",
+                "end": "rdata[3]"
+              },
+              "reg_read": {
+                "slack_ns": 7.83119,
+                "start": "_7134_",
+                "end": "rdata[10]"
+              },
+              "pin_store": {
+                "slack_ns": -2.01582,
+                "start": "addr[3]",
+                "end": "_7310_"
+              },
+              "feedback": {
+                "slack_ns": 9.45063,
+                "start": "_6670_",
+                "end": "_6670_"
+              }
+            }
+          },
+          "min": {
+            "worst_ns": 0.25979,
+            "paths": {
+              "pin_read": {
+                "slack_ns": 0.65791,
+                "start": "sel",
+                "end": "rdata[0]"
+              },
+              "reg_read": {
+                "slack_ns": 0.3845,
+                "start": "_7868_",
+                "end": "rdata[0]"
+              },
+              "pin_store": {
+                "slack_ns": 0.30284,
+                "start": "wdata[31]",
+                "end": "_6652_"
+              },
+              "feedback": {
+                "slack_ns": 0.25979,
+                "start": "_6652_",
+                "end": "_6652_"
+              }
+            }
+          },
+          "max_capacitance": 8,
+          "max_slew": 2082,
+          "within_limits": false
+        }
+      }
+    },
+    "original-tree": {
+      "added": 1412,
+      "cell": "sky130_fd_sc_hd__buf_2",
+      "previous_peak": 257,
+      "new_peak": 6,
+      "miswire_detected": "buffer contraction mismatch",
+      "area_um2": 91300.064,
+      "marker": "PULSE_PASS checks=1926 writes=65 reads=576",
+      "sha256": "4df15759295ac72da3020038e29bd49e631f02922942624538b8ee88e02663b8",
+      "corners": {
+        "tt_025C_1v80": {
+          "max": {
+            "worst_ns": 6.27205,
+            "paths": {
+              "pin_read": {
+                "slack_ns": 6.27205,
+                "start": "addr[4]",
+                "end": "rdata[11]"
+              },
+              "reg_read": {
+                "slack_ns": 7.62537,
+                "start": "_7651_",
+                "end": "rdata[0]"
+              },
+              "pin_store": {
+                "slack_ns": 7.13108,
+                "start": "addr[3]",
+                "end": "_7784_"
+              },
+              "feedback": {
+                "slack_ns": 9.14716,
+                "start": "_6751_",
+                "end": "_6751_"
+              }
+            }
+          },
+          "min": {
+            "worst_ns": 0.43,
+            "paths": {
+              "pin_read": {
+                "slack_ns": 0.50231,
+                "start": "sel",
+                "end": "rdata[0]"
+              },
+              "reg_read": {
+                "slack_ns": 0.70277,
+                "start": "_8498_",
+                "end": "rdata[10]"
+              },
+              "pin_store": {
+                "slack_ns": 0.60545,
+                "start": "wdata[10]",
+                "end": "_6700_"
+              },
+              "feedback": {
+                "slack_ns": 0.43,
+                "start": "_6702_",
+                "end": "_6702_"
+              }
+            }
+          },
+          "max_capacitance": 0,
+          "max_slew": 0,
+          "within_limits": true
+        },
+        "ss_100C_1v60": {
+          "max": {
+            "worst_ns": 4.66756,
+            "paths": {
+              "pin_read": {
+                "slack_ns": 4.66756,
+                "start": "addr[4]",
+                "end": "rdata[11]"
+              },
+              "reg_read": {
+                "slack_ns": 6.33803,
+                "start": "_7651_",
+                "end": "rdata[0]"
+              },
+              "pin_store": {
+                "slack_ns": 5.4164,
+                "start": "addr[3]",
+                "end": "_7784_"
+              },
+              "feedback": {
+                "slack_ns": 8.24315,
+                "start": "_6662_",
+                "end": "_6662_"
+              }
+            }
+          },
+          "min": {
+            "worst_ns": 0.78156,
+            "paths": {
+              "pin_read": {
+                "slack_ns": 0.78156,
+                "start": "sel",
+                "end": "rdata[0]"
+              },
+              "reg_read": {
+                "slack_ns": 1.55844,
+                "start": "_7868_",
+                "end": "rdata[0]"
+              },
+              "pin_store": {
+                "slack_ns": 0.95126,
+                "start": "wdata[10]",
+                "end": "_6700_"
+              },
+              "feedback": {
+                "slack_ns": 0.9049,
+                "start": "_6702_",
+                "end": "_6702_"
+              }
+            }
+          },
+          "max_capacitance": 0,
+          "max_slew": 0,
+          "within_limits": true
+        },
+        "ff_n40C_1v95": {
+          "max": {
+            "worst_ns": 6.89304,
+            "paths": {
+              "pin_read": {
+                "slack_ns": 6.89304,
+                "start": "addr[2]",
+                "end": "rdata[9]"
+              },
+              "reg_read": {
+                "slack_ns": 8.17957,
+                "start": "_6979_",
+                "end": "rdata[10]"
+              },
+              "pin_store": {
+                "slack_ns": 7.7507,
+                "start": "addr[3]",
+                "end": "_7784_"
+              },
+              "feedback": {
+                "slack_ns": 9.45194,
+                "start": "_6662_",
+                "end": "_6662_"
+              }
+            }
+          },
+          "min": {
+            "worst_ns": 0.25979,
+            "paths": {
+              "pin_read": {
+                "slack_ns": 0.38686,
+                "start": "sel",
+                "end": "rdata[0]"
+              },
+              "reg_read": {
+                "slack_ns": 0.37897,
+                "start": "_8498_",
+                "end": "rdata[10]"
+              },
+              "pin_store": {
+                "slack_ns": 0.47277,
+                "start": "wdata[31]",
+                "end": "_6652_"
+              },
+              "feedback": {
+                "slack_ns": 0.25979,
+                "start": "_6652_",
+                "end": "_6652_"
+              }
+            }
+          },
+          "max_capacitance": 0,
+          "max_slew": 0,
+          "within_limits": true
+        }
+      }
+    },
+    "valid": {
+      "area_um2": 73918.3936,
+      "sha256": "38ee0d41e5356d66f50926808c3aa1f6966eb176cf02bfb083bc4ac533ac40c0",
+      "corners": {
+        "tt_025C_1v80": {
+          "max": {
+            "worst_ns": -9.27925,
+            "paths": {
+              "pin_read": {
+                "slack_ns": -9.27925,
+                "start": "addr[2]",
+                "end": "rdata[0]"
+              },
+              "reg_read": {
+                "slack_ns": 6.48712,
+                "start": "_4758_",
+                "end": "rdata[0]"
+              },
+              "pin_store": {
+                "slack_ns": -7.17423,
+                "start": "addr[2]",
+                "end": "_3310_"
+              },
+              "feedback": {
+                "slack_ns": 9.27756,
+                "start": "_4726_",
+                "end": "_4726_"
+              }
+            }
+          },
+          "min": {
+            "worst_ns": 0.31548,
+            "paths": {
+              "pin_read": {
+                "slack_ns": 0.90521,
+                "start": "wr",
+                "end": "rdata[0]"
+              },
+              "reg_read": {
+                "slack_ns": 0.68068,
+                "start": "_4314_",
+                "end": "rdata[12]"
+              },
+              "pin_store": {
+                "slack_ns": 0.31548,
+                "start": "wdata[12]",
+                "end": "_2714_"
+              },
+              "feedback": {
+                "slack_ns": 0.39968,
+                "start": "_4718_",
+                "end": "_4718_"
+              }
+            }
+          },
+          "max_capacitance": 8,
+          "max_slew": 3187,
+          "within_limits": false
+        },
+        "ss_100C_1v60": {
+          "max": {
+            "worst_ns": -23.34018,
+            "paths": {
+              "pin_read": {
+                "slack_ns": -23.34018,
+                "start": "addr[2]",
+                "end": "rdata[0]"
+              },
+              "reg_read": {
+                "slack_ns": 4.65522,
+                "start": "_4775_",
+                "end": "rdata[0]"
+              },
+              "pin_store": {
+                "slack_ns": -21.00954,
+                "start": "addr[2]",
+                "end": "_2766_"
+              },
+              "feedback": {
+                "slack_ns": 8.59614,
+                "start": "_4726_",
+                "end": "_4726_"
+              }
+            }
+          },
+          "min": {
+            "worst_ns": 0.45555,
+            "paths": {
+              "pin_read": {
+                "slack_ns": 1.53514,
+                "start": "wr",
+                "end": "rdata[0]"
+              },
+              "reg_read": {
+                "slack_ns": 1.47312,
+                "start": "_4314_",
+                "end": "rdata[12]"
+              },
+              "pin_store": {
+                "slack_ns": 0.45555,
+                "start": "wdata[12]",
+                "end": "_2714_"
+              },
+              "feedback": {
+                "slack_ns": 0.83746,
+                "start": "_4718_",
+                "end": "_4718_"
+              }
+            }
+          },
+          "max_capacitance": 78,
+          "max_slew": 5827,
+          "within_limits": false
+        },
+        "ff_n40C_1v95": {
+          "max": {
+            "worst_ns": -2.12353,
+            "paths": {
+              "pin_read": {
+                "slack_ns": -2.12353,
+                "start": "addr[4]",
+                "end": "rdata[0]"
+              },
+              "reg_read": {
+                "slack_ns": 7.49691,
+                "start": "_4760_",
+                "end": "rdata[0]"
+              },
+              "pin_store": {
+                "slack_ns": -0.98764,
+                "start": "addr[3]",
+                "end": "_2766_"
+              },
+              "feedback": {
+                "slack_ns": 9.52441,
+                "start": "_4726_",
+                "end": "_4726_"
+              }
+            }
+          },
+          "min": {
+            "worst_ns": 0.23956,
+            "paths": {
+              "pin_read": {
+                "slack_ns": 0.62301,
+                "start": "wr",
+                "end": "rdata[0]"
+              },
+              "reg_read": {
+                "slack_ns": 0.35122,
+                "start": "_4314_",
+                "end": "rdata[12]"
+              },
+              "pin_store": {
+                "slack_ns": 0.26622,
+                "start": "wdata[12]",
+                "end": "_2714_"
+              },
+              "feedback": {
+                "slack_ns": 0.23956,
+                "start": "_4718_",
+                "end": "_4718_"
+              }
+            }
+          },
+          "max_capacitance": 8,
+          "max_slew": 2128,
+          "within_limits": false
+        }
+      }
+    },
+    "valid-tree": {
+      "added": 1415,
+      "cell": "sky130_fd_sc_hd__buf_2",
+      "previous_peak": 265,
+      "new_peak": 6,
+      "miswire_detected": "buffer contraction mismatch",
+      "area_um2": 81000.1856,
+      "marker": "PULSE_PASS checks=1926 writes=65 reads=576",
+      "sha256": "97844607d332ecb81a278219b034c233a192c738641b136f12cf6dba1e993893",
+      "corners": {
+        "tt_025C_1v80": {
+          "max": {
+            "worst_ns": 5.94136,
+            "paths": {
+              "pin_read": {
+                "slack_ns": 5.94136,
+                "start": "addr[2]",
+                "end": "rdata[0]"
+              },
+              "reg_read": {
+                "slack_ns": 7.34401,
+                "start": "_4768_",
+                "end": "rdata[0]"
+              },
+              "pin_store": {
+                "slack_ns": 7.17056,
+                "start": "addr[3]",
+                "end": "_3032_"
+              },
+              "feedback": {
+                "slack_ns": 9.27781,
+                "start": "_4722_",
+                "end": "_4722_"
+              }
+            }
+          },
+          "min": {
+            "worst_ns": 0.39968,
+            "paths": {
+              "pin_read": {
+                "slack_ns": 0.50708,
+                "start": "wr",
+                "end": "rdata[10]"
+              },
+              "reg_read": {
+                "slack_ns": 0.67715,
+                "start": "_4314_",
+                "end": "rdata[12]"
+              },
+              "pin_store": {
+                "slack_ns": 0.56601,
+                "start": "wdata[12]",
+                "end": "_2714_"
+              },
+              "feedback": {
+                "slack_ns": 0.39968,
+                "start": "_4718_",
+                "end": "_4718_"
+              }
+            }
+          },
+          "max_capacitance": 0,
+          "max_slew": 0,
+          "within_limits": true
+        },
+        "ss_100C_1v60": {
+          "max": {
+            "worst_ns": 4.29008,
+            "paths": {
+              "pin_read": {
+                "slack_ns": 4.29008,
+                "start": "addr[3]",
+                "end": "rdata[0]"
+              },
+              "reg_read": {
+                "slack_ns": 5.84967,
+                "start": "_4768_",
+                "end": "rdata[0]"
+              },
+              "pin_store": {
+                "slack_ns": 5.73039,
+                "start": "addr[2]",
+                "end": "_3736_"
+              },
+              "feedback": {
+                "slack_ns": 8.59671,
+                "start": "_4722_",
+                "end": "_4722_"
+              }
+            }
+          },
+          "min": {
+            "worst_ns": 0.81466,
+            "paths": {
+              "pin_read": {
+                "slack_ns": 0.81466,
+                "start": "wr",
+                "end": "rdata[10]"
+              },
+              "reg_read": {
+                "slack_ns": 1.47312,
+                "start": "_4314_",
+                "end": "rdata[12]"
+              },
+              "pin_store": {
+                "slack_ns": 0.90561,
+                "start": "wdata[12]",
+                "end": "_2714_"
+              },
+              "feedback": {
+                "slack_ns": 0.83746,
+                "start": "_4718_",
+                "end": "_4718_"
+              }
+            }
+          },
+          "max_capacitance": 0,
+          "max_slew": 0,
+          "within_limits": true
+        },
+        "ff_n40C_1v95": {
+          "max": {
+            "worst_ns": 6.67568,
+            "paths": {
+              "pin_read": {
+                "slack_ns": 6.67568,
+                "start": "addr[2]",
+                "end": "rdata[0]"
+              },
+              "reg_read": {
+                "slack_ns": 7.95811,
+                "start": "_4769_",
+                "end": "rdata[0]"
+              },
+              "pin_store": {
+                "slack_ns": 7.8528,
+                "start": "addr[3]",
+                "end": "_3032_"
+              },
+              "feedback": {
+                "slack_ns": 9.5247,
+                "start": "_4722_",
+                "end": "_4722_"
+              }
+            }
+          },
+          "min": {
+            "worst_ns": 0.23956,
+            "paths": {
+              "pin_read": {
+                "slack_ns": 0.3707,
+                "start": "wr",
+                "end": "rdata[10]"
+              },
+              "reg_read": {
+                "slack_ns": 0.34969,
+                "start": "_4314_",
+                "end": "rdata[12]"
+              },
+              "pin_store": {
+                "slack_ns": 0.43815,
+                "start": "wdata[12]",
+                "end": "_2714_"
+              },
+              "feedback": {
+                "slack_ns": 0.23956,
+                "start": "_4718_",
+                "end": "_4718_"
+              }
+            }
+          },
+          "max_capacitance": 0,
+          "max_slew": 0,
+          "within_limits": true
+        }
+      }
+    }
+  }
+}
