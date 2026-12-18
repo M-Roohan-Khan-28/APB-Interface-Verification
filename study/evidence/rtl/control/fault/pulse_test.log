@@ -1,0 +1,18 @@
+Reading pref.tcl
+
+# 2020.1
+
+# vsim -c -onfinish exit pulse_test -do "run -all; quit -code 0"
+# Start time: 05:09:26 on Dec 18,2026
+# Loading sv_std.std
+# Loading work.pulse_test
+# Loading work.study_top
+# Loading work.apb_if
+# Loading work.valid_ram
+# run -all
+# ** Fatal: PULSE_MISMATCH asserted addr=fd expected=00000000 actual=a561007f ready=1 err=0
+#    Time: 2583 ns  Scope: pulse_test.check File: pulse_test.sv Line: 15
+# ** Note: $finish    : pulse_test.sv(15)
+#    Time: 2583 ns  Iteration: 0  Instance: /pulse_test
+# End time: 05:09:27 on Dec 18,2026, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0

@@ -1,0 +1,969 @@
+/----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)
+
+-- Executing script file `valid.ys' --
+
+1. Executing SLANG frontend.
+Top level design units:
+    study_top
+
+Build succeeded: 0 errors, 0 warnings
+
+1.1. Executing UNDRIVEN pass. (resolve undriven signals)
+<suppressed ~25 debug messages>
+
+1.2. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\study_top.$2'.
+Cleaned up 1 empty switch.
+
+1.3. Executing TRIBUF pass.
+
+1.4. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+1.5. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+1.6. Executing PROC_INIT pass (extract init attributes).
+
+1.7. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~2 debug messages>
+
+1.8. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\study_top.$13'.
+     1/1: $16
+Creating decoders for process `\study_top.$2'.
+     1/1: $dut.valid$12
+
+1.9. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\study_top.$13'.
+Removing empty process `study_top.$13'.
+Found and cleaned up 1 empty switch in `\study_top.$2'.
+Removing empty process `study_top.$2'.
+Cleaned up 2 empty switches.
+
+1.10. Executing OPT_EXPR pass (perform const folding).
+Optimizing module study_top.
+<suppressed ~1 debug messages>
+
+2. Executing SYNTH pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \study_top
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \study_top
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module study_top.
+
+2.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module study_top.
+
+2.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \study_top..
+Removed 2 unused cells and 10 unused wires.
+<suppressed ~3 debug messages>
+
+2.5. Executing CHECK pass (checking for obvious problems).
+Checking module study_top...
+Found and reported 0 problems.
+
+2.6. Executing OPT pass (performing simple optimizations).
+
+2.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module study_top.
+
+2.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\study_top'.
+Computing hashes of 22 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+Computing hashes of 21 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+2.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \study_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~12 debug messages>
+
+2.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \study_top.
+    Consolidated identical input bits for $mux cell $17:
+      Old ports: A=0, B=32'11111111111111111111111111111111, Y=$17y
+      New ports: A=1'0, B=1'1, Y=$17y [0]
+      New connections: $17y [31:1] = { $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] $17y [0] }
+  Optimizing cells in module \study_top.
+Performed a total of 1 changes.
+
+2.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\study_top'.
+Computing hashes of 21 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+Removed a total of 0 cells.
+
+2.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+Changing const-value async load to async reset on $driver$dut.valid ($aldff) from module study_top.
+
+2.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \study_top..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+2.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module study_top.
+
+2.6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \study_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~12 debug messages>
+
+2.6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \study_top.
+Performed a total of 0 changes.
+
+2.6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\study_top'.
+Computing hashes of 21 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+Removed a total of 0 cells.
+
+2.6.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \study_top..
+
+2.6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module study_top.
+
+2.6.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.7. Executing FSM pass (extract and optimize FSM).
+
+2.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+2.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+2.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \study_top..
+
+2.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+2.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+2.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+2.8. Executing OPT pass (performing simple optimizations).
+
+2.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module study_top.
+
+2.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\study_top'.
+Computing hashes of 21 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+Removed a total of 0 cells.
+
+2.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \study_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~12 debug messages>
+
+2.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \study_top.
+Performed a total of 0 changes.
+
+2.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\study_top'.
+Computing hashes of 21 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+Removed a total of 0 cells.
+
+2.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $driver$dut.valid ($adff) from module study_top (D = $11y, Q = \dut.valid).
+
+2.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \study_top..
+Removed 1 unused cells and 1 unused wires.
+<suppressed ~2 debug messages>
+
+2.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module study_top.
+
+2.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \study_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+2.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \study_top.
+Performed a total of 0 changes.
+
+2.8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\study_top'.
+Computing hashes of 20 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+Removed a total of 0 cells.
+
+2.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \study_top..
+
+2.8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module study_top.
+
+2.8.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.9. Executing WREDUCE pass (reducing word size of cells).
+Converting cell study_top.$5 ($ge) from signed to unsigned.
+Removed top 1 bits (of 7) from port A of cell study_top.$5 ($ge).
+Converting cell study_top.$22 ($lt) from signed to unsigned.
+Removed top 1 bits (of 7) from port A of cell study_top.$22 ($lt).
+Removed top 1 bits (of 8) from port B of cell study_top.$22 ($lt).
+
+2.10. Executing PEEPOPT pass (run peephole optimizers).
+
+2.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \study_top..
+
+2.12. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module study_top:
+  creating $alu model for $22 ($lt): new $alu
+  creating $alu model for $5 ($ge): new $alu
+  creating $alu cell for $5: $auto$alumacc.cc:512:replace_alu$10
+  creating $alu cell for $22: $auto$alumacc.cc:512:replace_alu$23
+  created 2 $alu and 0 $macc cells.
+
+2.13. Executing SHARE pass (SAT-based resource sharing).
+
+2.14. Executing OPT pass (performing simple optimizations).
+
+2.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module study_top.
+<suppressed ~7 debug messages>
+
+2.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\study_top'.
+Computing hashes of 23 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+Removed a total of 0 cells.
+
+2.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \study_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+2.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \study_top.
+Performed a total of 0 changes.
+
+2.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\study_top'.
+Computing hashes of 23 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+Removed a total of 0 cells.
+
+2.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \study_top..
+Removed 4 unused cells and 13 unused wires.
+<suppressed ~6 debug messages>
+
+2.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module study_top.
+
+2.14.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.14.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \study_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+2.14.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \study_top.
+Performed a total of 0 changes.
+
+2.14.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\study_top'.
+Computing hashes of 18 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+Removed a total of 0 cells.
+
+2.14.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.14.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \study_top..
+
+2.14.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module study_top.
+
+2.14.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.15. Executing MEMORY pass.
+
+2.15.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+2.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+2.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+  Analyzing study_top.dut.payload write port 0.
+
+2.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+2.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `\dut.payload'[0] in module `\study_top': no output FF found.
+Checking read port address `\dut.payload'[0] in module `\study_top': no address FF found.
+
+2.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \study_top..
+
+2.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+2.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+2.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \study_top..
+
+2.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \study_top..
+
+2.17. Executing OPT pass (performing simple optimizations).
+
+2.17.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module study_top.
+<suppressed ~5 debug messages>
+
+2.17.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\study_top'.
+Computing hashes of 20 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+Removed a total of 0 cells.
+
+2.17.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.17.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \study_top..
+Removed 6 unused cells and 9 unused wires.
+<suppressed ~7 debug messages>
+
+2.17.5. Finished fast OPT passes.
+
+2.18. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory \dut.payload in module \study_top:
+  created 64 $dff cells and 0 static cells of width 32.
+  read interface: 0 $dff and 63 $mux cells.
+  write interface: 64 write mux blocks.
+
+2.19. Executing OPT pass (performing simple optimizations).
+
+2.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module study_top.
+<suppressed ~12 debug messages>
+
+2.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\study_top'.
+Computing hashes of 362 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+Removed a total of 0 cells.
+
+2.19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \study_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~193 debug messages>
+
+2.19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \study_top.
+Performed a total of 0 changes.
+
+2.19.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\study_top'.
+Computing hashes of 362 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+Removed a total of 0 cells.
+
+2.19.6. Executing OPT_SHARE pass.
+
+2.19.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.19.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \study_top..
+Removed 0 unused cells and 134 unused wires.
+<suppressed ~1 debug messages>
+
+2.19.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module study_top.
+
+2.19.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.19.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \study_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~193 debug messages>
+
+2.19.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \study_top.
+Performed a total of 0 changes.
+
+2.19.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\study_top'.
+Computing hashes of 362 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+Removed a total of 0 cells.
+
+2.19.14. Executing OPT_SHARE pass.
+
+2.19.15. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $memory\dut.payload[9]$62 ($dff) from module study_top (D = \wdata, Q = \dut.payload[9]).
+Adding EN signal on $memory\dut.payload[8]$60 ($dff) from module study_top (D = \wdata, Q = \dut.payload[8]).
+Adding EN signal on $memory\dut.payload[7]$58 ($dff) from module study_top (D = \wdata, Q = \dut.payload[7]).
+Adding EN signal on $memory\dut.payload[6]$56 ($dff) from module study_top (D = \wdata, Q = \dut.payload[6]).
+Adding EN signal on $memory\dut.payload[63]$170 ($dff) from module study_top (D = \wdata, Q = \dut.payload[63]).
+Adding EN signal on $memory\dut.payload[62]$168 ($dff) from module study_top (D = \wdata, Q = \dut.payload[62]).
+Adding EN signal on $memory\dut.payload[61]$166 ($dff) from module study_top (D = \wdata, Q = \dut.payload[61]).
+Adding EN signal on $memory\dut.payload[60]$164 ($dff) from module study_top (D = \wdata, Q = \dut.payload[60]).
+Adding EN signal on $memory\dut.payload[5]$54 ($dff) from module study_top (D = \wdata, Q = \dut.payload[5]).
+Adding EN signal on $memory\dut.payload[59]$162 ($dff) from module study_top (D = \wdata, Q = \dut.payload[59]).
+Adding EN signal on $memory\dut.payload[58]$160 ($dff) from module study_top (D = \wdata, Q = \dut.payload[58]).
+Adding EN signal on $memory\dut.payload[57]$158 ($dff) from module study_top (D = \wdata, Q = \dut.payload[57]).
+Adding EN signal on $memory\dut.payload[56]$156 ($dff) from module study_top (D = \wdata, Q = \dut.payload[56]).
+Adding EN signal on $memory\dut.payload[55]$154 ($dff) from module study_top (D = \wdata, Q = \dut.payload[55]).
+Adding EN signal on $memory\dut.payload[54]$152 ($dff) from module study_top (D = \wdata, Q = \dut.payload[54]).
+Adding EN signal on $memory\dut.payload[53]$150 ($dff) from module study_top (D = \wdata, Q = \dut.payload[53]).
+Adding EN signal on $memory\dut.payload[52]$148 ($dff) from module study_top (D = \wdata, Q = \dut.payload[52]).
+Adding EN signal on $memory\dut.payload[51]$146 ($dff) from module study_top (D = \wdata, Q = \dut.payload[51]).
+Adding EN signal on $memory\dut.payload[50]$144 ($dff) from module study_top (D = \wdata, Q = \dut.payload[50]).
+Adding EN signal on $memory\dut.payload[4]$52 ($dff) from module study_top (D = \wdata, Q = \dut.payload[4]).
+Adding EN signal on $memory\dut.payload[49]$142 ($dff) from module study_top (D = \wdata, Q = \dut.payload[49]).
+Adding EN signal on $memory\dut.payload[48]$140 ($dff) from module study_top (D = \wdata, Q = \dut.payload[48]).
+Adding EN signal on $memory\dut.payload[47]$138 ($dff) from module study_top (D = \wdata, Q = \dut.payload[47]).
+Adding EN signal on $memory\dut.payload[46]$136 ($dff) from module study_top (D = \wdata, Q = \dut.payload[46]).
+Adding EN signal on $memory\dut.payload[45]$134 ($dff) from module study_top (D = \wdata, Q = \dut.payload[45]).
+Adding EN signal on $memory\dut.payload[44]$132 ($dff) from module study_top (D = \wdata, Q = \dut.payload[44]).
+Adding EN signal on $memory\dut.payload[43]$130 ($dff) from module study_top (D = \wdata, Q = \dut.payload[43]).
+Adding EN signal on $memory\dut.payload[42]$128 ($dff) from module study_top (D = \wdata, Q = \dut.payload[42]).
+Adding EN signal on $memory\dut.payload[41]$126 ($dff) from module study_top (D = \wdata, Q = \dut.payload[41]).
+Adding EN signal on $memory\dut.payload[40]$124 ($dff) from module study_top (D = \wdata, Q = \dut.payload[40]).
+Adding EN signal on $memory\dut.payload[3]$50 ($dff) from module study_top (D = \wdata, Q = \dut.payload[3]).
+Adding EN signal on $memory\dut.payload[39]$122 ($dff) from module study_top (D = \wdata, Q = \dut.payload[39]).
+Adding EN signal on $memory\dut.payload[38]$120 ($dff) from module study_top (D = \wdata, Q = \dut.payload[38]).
+Adding EN signal on $memory\dut.payload[37]$118 ($dff) from module study_top (D = \wdata, Q = \dut.payload[37]).
+Adding EN signal on $memory\dut.payload[36]$116 ($dff) from module study_top (D = \wdata, Q = \dut.payload[36]).
+Adding EN signal on $memory\dut.payload[35]$114 ($dff) from module study_top (D = \wdata, Q = \dut.payload[35]).
+Adding EN signal on $memory\dut.payload[34]$112 ($dff) from module study_top (D = \wdata, Q = \dut.payload[34]).
+Adding EN signal on $memory\dut.payload[33]$110 ($dff) from module study_top (D = \wdata, Q = \dut.payload[33]).
+Adding EN signal on $memory\dut.payload[32]$108 ($dff) from module study_top (D = \wdata, Q = \dut.payload[32]).
+Adding EN signal on $memory\dut.payload[31]$106 ($dff) from module study_top (D = \wdata, Q = \dut.payload[31]).
+Adding EN signal on $memory\dut.payload[30]$104 ($dff) from module study_top (D = \wdata, Q = \dut.payload[30]).
+Adding EN signal on $memory\dut.payload[2]$48 ($dff) from module study_top (D = \wdata, Q = \dut.payload[2]).
+Adding EN signal on $memory\dut.payload[29]$102 ($dff) from module study_top (D = \wdata, Q = \dut.payload[29]).
+Adding EN signal on $memory\dut.payload[28]$100 ($dff) from module study_top (D = \wdata, Q = \dut.payload[28]).
+Adding EN signal on $memory\dut.payload[27]$98 ($dff) from module study_top (D = \wdata, Q = \dut.payload[27]).
+Adding EN signal on $memory\dut.payload[26]$96 ($dff) from module study_top (D = \wdata, Q = \dut.payload[26]).
+Adding EN signal on $memory\dut.payload[25]$94 ($dff) from module study_top (D = \wdata, Q = \dut.payload[25]).
+Adding EN signal on $memory\dut.payload[24]$92 ($dff) from module study_top (D = \wdata, Q = \dut.payload[24]).
+Adding EN signal on $memory\dut.payload[23]$90 ($dff) from module study_top (D = \wdata, Q = \dut.payload[23]).
+Adding EN signal on $memory\dut.payload[22]$88 ($dff) from module study_top (D = \wdata, Q = \dut.payload[22]).
+Adding EN signal on $memory\dut.payload[21]$86 ($dff) from module study_top (D = \wdata, Q = \dut.payload[21]).
+Adding EN signal on $memory\dut.payload[20]$84 ($dff) from module study_top (D = \wdata, Q = \dut.payload[20]).
+Adding EN signal on $memory\dut.payload[1]$46 ($dff) from module study_top (D = \wdata, Q = \dut.payload[1]).
+Adding EN signal on $memory\dut.payload[19]$82 ($dff) from module study_top (D = \wdata, Q = \dut.payload[19]).
+Adding EN signal on $memory\dut.payload[18]$80 ($dff) from module study_top (D = \wdata, Q = \dut.payload[18]).
+Adding EN signal on $memory\dut.payload[17]$78 ($dff) from module study_top (D = \wdata, Q = \dut.payload[17]).
+Adding EN signal on $memory\dut.payload[16]$76 ($dff) from module study_top (D = \wdata, Q = \dut.payload[16]).
+Adding EN signal on $memory\dut.payload[15]$74 ($dff) from module study_top (D = \wdata, Q = \dut.payload[15]).
+Adding EN signal on $memory\dut.payload[14]$72 ($dff) from module study_top (D = \wdata, Q = \dut.payload[14]).
+Adding EN signal on $memory\dut.payload[13]$70 ($dff) from module study_top (D = \wdata, Q = \dut.payload[13]).
+Adding EN signal on $memory\dut.payload[12]$68 ($dff) from module study_top (D = \wdata, Q = \dut.payload[12]).
+Adding EN signal on $memory\dut.payload[11]$66 ($dff) from module study_top (D = \wdata, Q = \dut.payload[11]).
+Adding EN signal on $memory\dut.payload[10]$64 ($dff) from module study_top (D = \wdata, Q = \dut.payload[10]).
+Adding EN signal on $memory\dut.payload[0]$44 ($dff) from module study_top (D = \wdata, Q = \dut.payload[0]).
+
+2.19.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \study_top..
+Removed 64 unused cells and 64 unused wires.
+<suppressed ~65 debug messages>
+
+2.19.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module study_top.
+
+2.19.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.19.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \study_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~65 debug messages>
+
+2.19.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \study_top.
+Performed a total of 0 changes.
+
+2.19.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\study_top'.
+Computing hashes of 298 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+Removed a total of 0 cells.
+
+2.19.22. Executing OPT_SHARE pass.
+
+2.19.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.19.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \study_top..
+
+2.19.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module study_top.
+
+2.19.26. Finished fast OPT passes. (There is nothing left to do.)
+
+2.20. Executing TECHMAP pass (map to technology primitives).
+
+2.20.1. Executing Verilog-2005 frontend: /nix/store/f1q0w7rd0a4ny4hqvfxlhs4cmariidcy-yosys-0.62/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/nix/store/f1q0w7rd0a4ny4hqvfxlhs4cmariidcy-yosys-0.62/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+2.20.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod$adbaf76fa5a3091a329503792521395f8ff4d1a4\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $adffe.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $logic_and.
+Using template $paramod$eaeb96106163dbf82031649d189817109fe07c69\_90_demux for cells of type $demux.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $bmux.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod$46c272b461898a6a76adeeeedb0917ce1a81b478\_90_demux for cells of type $demux.
+Using template $paramod$63301a5e78ceb1f2c17a4ac1894f292ed5701c1f\_90_demux for cells of type $demux.
+Using template $paramod$5d1d2614b24accd0f9d06c4779fd9ef771faf494\_90_demux for cells of type $demux.
+No more expansions possible.
+<suppressed ~877 debug messages>
+
+2.21. Executing OPT pass (performing simple optimizations).
+
+2.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module study_top.
+<suppressed ~3206 debug messages>
+
+2.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\study_top'.
+Computing hashes of 4545 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+Computing hashes of 4537 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+Computing hashes of 4527 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+Computing hashes of 4511 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+Computing hashes of 4451 cells of `\study_top'.
+Finding duplicate cells in `\study_top'.
+<suppressed ~282 debug messages>
+Removed a total of 94 cells.
+
+2.21.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.21.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \study_top..
+Removed 0 unused cells and 459 unused wires.
+<suppressed ~1 debug messages>
+
+2.21.5. Finished fast OPT passes.
+
+2.22. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `study_top'. Setting top module to study_top.
+
+2.22.1. Analyzing design hierarchy..
+Top module:  \study_top
+
+2.22.2. Analyzing design hierarchy..
+Top module:  \study_top
+Removed 0 unused modules.
+
+2.23. Printing statistics.
+
+=== study_top ===
+
+        +----------Local Count, excluding submodules.
+        |
+      237 wires
+     4589 wire bits
+       87 public wires
+     2277 public wire bits
+       10 ports
+       79 port bits
+     4451 cells
+      157   $_AND_
+       64   $_DFFE_PN0P_
+     2048   $_DFFE_PP_
+     2111   $_MUX_
+        7   $_NOT_
+       64   $_OR_
+
+2.24. Executing CHECK pass (checking for obvious problems).
+Checking module study_top...
+Found and reported 0 problems.
+
+3. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__edfxtp_1 (noninv, pins=4, area=30.03) is a direct match for cell type $_DFFE_PP_.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    \sky130_fd_sc_hd__edfxtp_1 _DFFE_PP_ (.CLK( C), .D( D), .DE( E), .Q( Q));
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+3.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~24 debug messages>
+Mapping DFF cells in module `\study_top':
+  mapped 2048 $_DFFE_PP_ cells to \sky130_fd_sc_hd__edfxtp_1 cells.
+  mapped 64 $_DFF_PN0_ cells to \sky130_fd_sc_hd__dfrtp_1 cells.
+
+4. Executing ABC pass (technology mapping using ABC).
+
+4.1. Extracting gate netlist of module `\study_top' to `<abc-temp-dir>/input.blif'..
+
+4.1.1. Executed ABC.
+Extracted 2403 gates and 4526 wires to a netlist network with 2122 inputs and 160 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif
+ABC: + read_lib -w $SKY130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+ABC: Parsing finished successfully.  Parsing time =     0.10 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__diode_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_0".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_8".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_bleeder_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__lpflow_inputisolatch_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "$SKY130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.15 sec
+ABC: Memory =   19.85 MB. Time =     0.15 sec
+ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + strash
+ABC: + &get -n
+ABC: + &fraig -x
+ABC: + &put
+ABC: + scorr
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2
+ABC: + dretime
+ABC: + strash
+ABC: + &get -n
+ABC: + &dch -f
+ABC: + &nf
+ABC: + &put
+ABC: + write_blif <abc-temp-dir>/output.blif
+
+4.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a211o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a21o_1 cells:       64
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:       32
+ABC RESULTS:   sky130_fd_sc_hd__a221oi_1 cells:       51
+ABC RESULTS:   sky130_fd_sc_hd__a222oi_1 cells:      474
+ABC RESULTS:   sky130_fd_sc_hd__a22o_1 cells:       51
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_1 cells:      216
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_1 cells:      261
+ABC RESULTS:   sky130_fd_sc_hd__a41oi_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__and2_0 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and3_1 cells:       66
+ABC RESULTS:   sky130_fd_sc_hd__and3b_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__clkinv_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_inputiso1p_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_isobufsrc_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:       56
+ABC RESULTS:   sky130_fd_sc_hd__nand3_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nand3b_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nor2b_1 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__nor4_1 cells:       66
+ABC RESULTS:   sky130_fd_sc_hd__or3_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or3b_1 cells:        2
+ABC RESULTS:        internal signals:     2244
+ABC RESULTS:           input signals:     2122
+ABC RESULTS:          output signals:      160
+Removing temp directory.
+Removing global temp directory.
+
+5. Executing Liberty frontend: $SKY130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+Removed 0 unused cells and 2369 unused wires.
+
+6. Executing CHECK pass (checking for obvious problems).
+Checking module study_top...
+Found and reported 0 problems.
+
+7. Printing statistics.
+
+=== study_top ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        |
+     1427        - wires
+     3617        - wire bits
+       86        - public wires
+     2276        - public wire bits
+       10        - ports
+       79        - port bits
+     3485 7.39E+04 cells
+        1    8.758   sky130_fd_sc_hd__a211o_1
+       64  480.461   sky130_fd_sc_hd__a21o_1
+       32  160.154   sky130_fd_sc_hd__a21oi_1
+       51  446.678   sky130_fd_sc_hd__a221oi_1
+      474  4744.55   sky130_fd_sc_hd__a222oi_1
+       51  446.678   sky130_fd_sc_hd__a22o_1
+      216 1.62E+03   sky130_fd_sc_hd__a22oi_1
+      261 1.63E+03   sky130_fd_sc_hd__a31oi_1
+        3   26.275   sky130_fd_sc_hd__a41oi_1
+        1    6.256   sky130_fd_sc_hd__and2_0
+       66  412.896   sky130_fd_sc_hd__and3_1
+        5   43.792   sky130_fd_sc_hd__and3b_1
+        1    3.754   sky130_fd_sc_hd__clkinv_1
+       64  1.6E+03   sky130_fd_sc_hd__dfrtp_1
+     2048 6.15E+04   sky130_fd_sc_hd__edfxtp_1
+        1    6.256   sky130_fd_sc_hd__lpflow_inputiso1p_1
+        1    6.256   sky130_fd_sc_hd__lpflow_isobufsrc_1
+       56  210.202   sky130_fd_sc_hd__nand2_1
+        2    10.01   sky130_fd_sc_hd__nand3_1
+        2   15.014   sky130_fd_sc_hd__nand3b_1
+        2    7.507   sky130_fd_sc_hd__nor2_1
+        7   43.792   sky130_fd_sc_hd__nor2b_1
+        2    10.01   sky130_fd_sc_hd__nor3_1
+        5   37.536   sky130_fd_sc_hd__nor3b_1
+       66  412.896   sky130_fd_sc_hd__nor4_1
+        1    6.256   sky130_fd_sc_hd__or3_1
+        2   17.517   sky130_fd_sc_hd__or3b_1
+
+   Chip area for module '\study_top': 73918.393600
+     of which used for sequential elements: 63100.518400 (85.37%)
+
+8. Executing Verilog backend.
+Dumping module `\study_top'.
+
+End of script. Logfile hash: 94be49eff2, CPU: user 0.93s system 0.07s, MEM: 72.23 MB peak
+Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)
+Time spent: 48% 1x abc (0 sec), 11% 2x write_verilog (0 sec), ...

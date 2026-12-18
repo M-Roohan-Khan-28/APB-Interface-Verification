@@ -1,5 +1,7 @@
 # APB RAM Interface and Verification
 
+[APB reset study](study/README.md) compares the released RAM with a separate valid-bit implementation. The mapped SKY130 cell area fell by 12.25% in this experiment. Old payloads remain in storage after reset.
+
 See the [separate reusable APB UVM adapter](docs/UVM_ADAPTER.md) for the new
 deterministic UVM/SVA milestone and its explicit coverage/licence limits.
 

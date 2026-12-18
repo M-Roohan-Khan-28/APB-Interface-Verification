@@ -1,0 +1,200 @@
+{
+  "status": "PASS",
+  "inputs": {
+    "design.sv": "7990d218af15cf5573dd7e2e71e3a9a5f6b2fb1061f42828dee13affeb5c56ec",
+    "valid_ram.sv": "037dbec22dfe185958e16154882fbe7a19dbb62fe2d897d62914412b4c4179ea",
+    "top.sv": "ab148301f5d3992ab95828c472b2c94a6f99fb05e9b57ea1c6f87a15a8532d3a",
+    "pulse_test.sv": "3b972955361e87e445444558f878f9cd822908b793379bab9f61e7220737f2ee",
+    "apb64_monitor.sv": "4bdf28ee3845665ca7f444aead6317109c4fc309ab660eeab1dd19115ad21357",
+    "tb_portable.sv": "68a083e552fd8a0d2689dd4106ebc47489ee0aaca27ed0d04cd47d05dd26df57",
+    "apb64_contract_test.sv": "b0d146af8158541ad8255167c403aec4b0bbd4b7a47607ab49dbc19dd45f335d",
+    "apb64_protocol_negative.sv": "5e96969bec13ccc498872c7aab09d916e8303b96b92970e47efeeb915fda3699",
+    "verify.py": "5e11ce9b21afc9d192d355586eccf2a77983f16ff3118a89dfd6944917cbeaa7"
+  },
+  "steps": [
+    {
+      "label": "version",
+      "args": [
+        "vsim",
+        "-version"
+      ],
+      "exit": 0
+    },
+    {
+      "variant": "original",
+      "compiled": {
+        "design.sv": "7990d218af15cf5573dd7e2e71e3a9a5f6b2fb1061f42828dee13affeb5c56ec",
+        "valid_ram.sv": "037dbec22dfe185958e16154882fbe7a19dbb62fe2d897d62914412b4c4179ea",
+        "top.sv": "ab148301f5d3992ab95828c472b2c94a6f99fb05e9b57ea1c6f87a15a8532d3a",
+        "pulse_test.sv": "3b972955361e87e445444558f878f9cd822908b793379bab9f61e7220737f2ee",
+        "apb64_monitor.sv": "4bdf28ee3845665ca7f444aead6317109c4fc309ab660eeab1dd19115ad21357",
+        "tb_portable.sv": "68a083e552fd8a0d2689dd4106ebc47489ee0aaca27ed0d04cd47d05dd26df57",
+        "apb64_contract_test.sv": "b0d146af8158541ad8255167c403aec4b0bbd4b7a47607ab49dbc19dd45f335d",
+        "apb64_protocol_negative.sv": "5e96969bec13ccc498872c7aab09d916e8303b96b92970e47efeeb915fda3699"
+      }
+    },
+    {
+      "label": "library",
+      "args": [
+        "vlib",
+        "work"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "compile",
+      "args": [
+        "vlog",
+        "-sv",
+        "design.sv",
+        "valid_ram.sv",
+        "top.sv",
+        "pulse_test.sv",
+        "apb64_monitor.sv",
+        "tb_portable.sv",
+        "apb64_contract_test.sv",
+        "apb64_protocol_negative.sv"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "pulse_test",
+      "args": [
+        "vsim",
+        "-c",
+        "-onfinish",
+        "exit",
+        "pulse_test",
+        "-do",
+        "run -all; quit -code 0"
+      ],
+      "exit": 0,
+      "marker": "PULSE_PASS checks=1926 writes=65 reads=576"
+    },
+    {
+      "label": "tb_apb_portable",
+      "args": [
+        "vsim",
+        "-c",
+        "-onfinish",
+        "exit",
+        "tb_apb_portable",
+        "-do",
+        "run -all; quit -code 0"
+      ],
+      "exit": 0,
+      "marker": "PORTABLE_TEST_PASS APB checks=1317"
+    },
+    {
+      "label": "apb64_contract_test",
+      "args": [
+        "vsim",
+        "-c",
+        "-onfinish",
+        "exit",
+        "apb64_contract_test",
+        "-do",
+        "run -all; quit -code 0"
+      ],
+      "exit": 0,
+      "marker": "APB64_CONTRACT_PASS checks=2697 issued=673 accepted=673 writes=153 reads=520 aliases=80 back_to_back=5 resets=3 seed=0x28AB6407"
+    },
+    {
+      "label": "apb64_protocol_negative",
+      "args": [
+        "vsim",
+        "-c",
+        "-onfinish",
+        "exit",
+        "apb64_protocol_negative",
+        "-do",
+        "run -all; quit -code 0"
+      ],
+      "exit": 0,
+      "marker": "APB64_NEGATIVE_PASS cases=3 legal=1"
+    },
+    {
+      "variant": "valid",
+      "compiled": {
+        "design.sv": "7990d218af15cf5573dd7e2e71e3a9a5f6b2fb1061f42828dee13affeb5c56ec",
+        "valid_ram.sv": "037dbec22dfe185958e16154882fbe7a19dbb62fe2d897d62914412b4c4179ea",
+        "top.sv": "ab148301f5d3992ab95828c472b2c94a6f99fb05e9b57ea1c6f87a15a8532d3a",
+        "pulse_test.sv": "3b972955361e87e445444558f878f9cd822908b793379bab9f61e7220737f2ee",
+        "apb64_monitor.sv": "4bdf28ee3845665ca7f444aead6317109c4fc309ab660eeab1dd19115ad21357",
+        "tb_portable.sv": "55686183c02bcdb61c1086fb712da0ed83d74486dc6568eb40a63e2ba2841b13",
+        "apb64_contract_test.sv": "10315c1232498682c6ba78bf65c4507930b1d64959a9c455ba61b1edfdbcb6a0",
+        "apb64_protocol_negative.sv": "5e96969bec13ccc498872c7aab09d916e8303b96b92970e47efeeb915fda3699"
+      }
+    },
+    {
+      "label": "library",
+      "args": [
+        "vlib",
+        "work"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "compile",
+      "args": [
+        "vlog",
+        "-sv",
+        "+define+VALID_ONLY",
+        "design.sv",
+        "valid_ram.sv",
+        "top.sv",
+        "pulse_test.sv",
+        "apb64_monitor.sv",
+        "tb_portable.sv",
+        "apb64_contract_test.sv",
+        "apb64_protocol_negative.sv"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "pulse_test",
+      "args": [
+        "vsim",
+        "-c",
+        "-onfinish",
+        "exit",
+        "pulse_test",
+        "-do",
+        "run -all; quit -code 0"
+      ],
+      "exit": 0,
+      "marker": "PULSE_PASS checks=1926 writes=65 reads=576"
+    },
+    {
+      "label": "tb_apb_portable",
+      "args": [
+        "vsim",
+        "-c",
+        "-onfinish",
+        "exit",
+        "tb_apb_portable",
+        "-do",
+        "run -all; quit -code 0"
+      ],
+      "exit": 0,
+      "marker": "PORTABLE_TEST_PASS APB checks=1317"
+    },
+    {
+      "label": "apb64_contract_test",
+      "args": [
+        "vsim",
+        "-c",
+        "-onfinish",
+        "exit",
+        "apb64_contract_test",
+        "-do",
+        "run -all; quit -code 0"
+      ],
+      "exit": 0,
+      "marker": "APB64_CONTRACT_PASS checks=2697 issued=673 accepted=673 writes=153 reads=520 aliases=80 back_to_back=5 resets=3 seed=0x28AB6407"
+    }
+  ],
+  "simulator": "Model Technology ModelSim - INTEL FPGA STARTER EDITION vsim 2020.1 Simulator 2020.02 Feb 28 2020",
+  "control_exit": 1,
+  "detected": "PULSE_MISMATCH asserted addr=fd expected=00000000 actual=a561007f ready=1 err=0"
+}

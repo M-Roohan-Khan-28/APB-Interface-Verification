@@ -1,0 +1,177 @@
+{
+  "status": "PASS",
+  "steps": [
+    {
+      "name": "yosys",
+      "args": [
+        "yosys",
+        "-V"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "iverilog",
+      "args": [
+        "iverilog",
+        "-V"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "original-map",
+      "args": [
+        "yosys",
+        "-m",
+        "slang",
+        "-s",
+        "original.ys"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "original-model",
+      "args": [
+        "yosys",
+        "-s",
+        "original-sim.ys"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "original-compile",
+      "args": [
+        "iverilog",
+        "-g2012",
+        "-s",
+        "pulse_test",
+        "-o",
+        "original",
+        "original-sim.v",
+        "pulse_test.sv"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "original-pulse",
+      "args": [
+        "vvp",
+        "original"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "valid-map",
+      "args": [
+        "yosys",
+        "-m",
+        "slang",
+        "-s",
+        "valid.ys"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "valid-model",
+      "args": [
+        "yosys",
+        "-s",
+        "valid-sim.ys"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "valid-compile",
+      "args": [
+        "iverilog",
+        "-g2012",
+        "-s",
+        "pulse_test",
+        "-o",
+        "valid",
+        "valid-sim.v",
+        "pulse_test.sv"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "valid-pulse",
+      "args": [
+        "vvp",
+        "valid"
+      ],
+      "exit": 0
+    }
+  ],
+  "inputs": {
+    "design.sv": "7990d218af15cf5573dd7e2e71e3a9a5f6b2fb1061f42828dee13affeb5c56ec",
+    "valid_ram.sv": "037dbec22dfe185958e16154882fbe7a19dbb62fe2d897d62914412b4c4179ea",
+    "top.sv": "ab148301f5d3992ab95828c472b2c94a6f99fb05e9b57ea1c6f87a15a8532d3a",
+    "pulse_test.sv": "3b972955361e87e445444558f878f9cd822908b793379bab9f61e7220737f2ee",
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+    "map.py": "81ee53b916f6d8f95ee8ba6a78c2f8e3cb00edb81e27c985656f9650a4a96be5"
+  },
+  "yosys": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+  "iverilog": "Icarus Verilog version 13.0 (devel) ()",
+  "original": {
+    "area_um2": 84233.2864,
+    "cells": 5390,
+    "breakdown": {
+      "a21oi_1": 32,
+      "a222oi_1": 429,
+      "a22oi_1": 339,
+      "a31oi_1": 173,
+      "a41oi_1": 83,
+      "and3_1": 2,
+      "and3b_1": 3,
+      "dfrtp_1": 2048,
+      "mux2_1": 2048,
+      "nand2_1": 92,
+      "nand2b_1": 1,
+      "nand3_1": 1,
+      "nand3b_1": 3,
+      "nor2_1": 65,
+      "nor3_1": 1,
+      "nor3b_1": 3,
+      "nor4_1": 64,
+      "or3_1": 1,
+      "or3b_1": 2
+    },
+    "netlist_sha256": "4fd4c1bed2efe0fa3f7495e534685a3e9026a5a1e67e6dba579cd620c40c3d37",
+    "marker": "PULSE_PASS checks=1926 writes=65 reads=576"
+  },
+  "valid": {
+    "area_um2": 73918.3936,
+    "cells": 3485,
+    "breakdown": {
+      "a211o_1": 1,
+      "a21o_1": 64,
+      "a21oi_1": 32,
+      "a221oi_1": 51,
+      "a222oi_1": 474,
+      "a22o_1": 51,
+      "a22oi_1": 216,
+      "a31oi_1": 261,
+      "a41oi_1": 3,
+      "and2_0": 1,
+      "and3_1": 66,
+      "and3b_1": 5,
+      "clkinv_1": 1,
+      "dfrtp_1": 64,
+      "edfxtp_1": 2048,
+      "lpflow_inputiso1p_1": 1,
+      "lpflow_isobufsrc_1": 1,
+      "nand2_1": 56,
+      "nand3_1": 2,
+      "nand3b_1": 2,
+      "nor2_1": 2,
+      "nor2b_1": 7,
+      "nor3_1": 2,
+      "nor3b_1": 5,
+      "nor4_1": 66,
+      "or3_1": 1,
+      "or3b_1": 2
+    },
+    "netlist_sha256": "38ee0d41e5356d66f50926808c3aa1f6966eb176cf02bfb083bc4ac533ac40c0",
+    "marker": "PULSE_PASS checks=1926 writes=65 reads=576"
+  }
+}

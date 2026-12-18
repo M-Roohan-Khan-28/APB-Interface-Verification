@@ -1,0 +1,2 @@
+PULSE_PASS checks=1926 writes=65 reads=576
+pulse_test.sv:52: $finish called at 12846000 (1ps)
