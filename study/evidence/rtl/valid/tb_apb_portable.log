@@ -1,0 +1,16 @@
+Reading pref.tcl
+
+# 2020.1
+
+# vsim -c -onfinish exit tb_apb_portable -do "run -all; quit -code 0"
+# Start time: 05:09:22 on Dec 18,2026
+# Loading sv_std.std
+# Loading work.tb_apb_portable
+# Loading work.apb_if
+# Loading work.valid_ram
+# run -all
+# PORTABLE_TEST_PASS APB checks=1317
+# ** Note: $finish    : tb_portable.sv(170)
+#    Time: 7951 ns  Iteration: 0  Instance: /tb_apb_portable
+# End time: 05:09:23 on Dec 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
